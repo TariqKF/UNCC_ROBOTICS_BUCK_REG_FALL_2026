@@ -3403,13 +3403,7 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2769120-ee03-4847-932f-f08adde46ac7")
-	)
-	(junction
-		(at 226.06 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4b02a2c-cfab-422d-a225-2c80500d61c2")
-	)
+	)
 	(junction
 		(at 83.82 166.37)
 		(diameter 0)
@@ -4337,17 +4331,7 @@
 			(type default)
 		)
 		(uuid "7740869e-28b5-4576-9ed8-34adc6d8dc61")
-	)
-	(wire
-		(pts
-			(xy 226.06 69.85) (xy 226.06 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "789e51bb-7760-4acc-8495-5c27b04226b9")
-	)
+	)
 	(wire
 		(pts
 			(xy 83.82 160.02) (xy 83.82 166.37)
@@ -4517,6 +4501,16 @@
 			(type default)
 		)
 		(uuid "8b0f242b-f171-4f1f-8347-e76a671cdbc5")
+	)
+	(wire
+		(pts
+			(xy 210.82 55.88) (xy 226.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4e5265e-7b48-4901-80aa-0faa14106ae1")
 	)
 	(wire
 		(pts
@@ -4957,17 +4951,7 @@
 			(type default)
 		)
 		(uuid "c4433cec-8046-42c1-94aa-4a444efbdf67")
-	)
-	(wire
-		(pts
-			(xy 210.82 55.88) (xy 226.06 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4e5265e-7b48-4901-80aa-0faa14106ae1")
-	)
+	)
 	(wire
 		(pts
 			(xy 161.29 124.46) (xy 175.26 124.46)
@@ -5007,17 +4991,7 @@
 			(type default)
 		)
 		(uuid "ccb406e8-f2fc-4835-8166-6481e5bc3396")
-	)
-	(wire
-		(pts
-			(xy 205.74 69.85) (xy 226.06 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ccca9daf-59c2-4fb2-86fe-e0f0426cac5d")
-	)
+	)
 	(wire
 		(pts
 			(xy 148.59 119.38) (xy 135.89 119.38)
@@ -9713,7 +9687,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "828186da-b505-404e-8654-132335930acf")
 		(property "Reference" "U2"
 			(at 256.54 19.05 90)
@@ -9736,7 +9709,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 265.43 43.815 0)
+			(at 247.65 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9747,7 +9720,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/LM74700-Q1"
-			(at 265.43 43.815 0)
+			(at 247.65 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11592,6 +11565,86 @@
 			(project "Buck-Booster-Convertor"
 				(path "/1a75d858-fbd4-4c6d-85d6-f31313a4ca44/ad5b4d14-aed5-4d56-9ecb-80bc3f08ad37"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 205.74 69.85 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ebbfe63-3cd4-4284-ac49-30fe7d5f288d")
+		(property "Reference" "#PWR031"
+			(at 205.74 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 205.74 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 205.74 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e71dcbb-86bd-46b6-9a55-1882ba135406")
+		)
+		(instances
+			(project "Buck-Booster-Convertor"
+				(path "/1a75d858-fbd4-4c6d-85d6-f31313a4ca44/ad5b4d14-aed5-4d56-9ecb-80bc3f08ad37"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
