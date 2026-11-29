@@ -1,6 +1,6 @@
-# Fixes in this copy (2026-11-29)
+# Fixes (2026-11-29)
 
-This folder is a fixed copy of `../Buck-Booster-Convertor`. The original was not modified.
+These corrections were made to the layout and schematic before release. Later, the board was also trimmed from 130 to 124 mm long, the mounting holes were moved in, and the ground-plane outlines were squared to the board edge.
 
 **Result:** DRC 0 errors, 0 unconnected; ERC 0 errors. Only cosmetic silkscreen warnings remain, plus "extra footprint" notes for the 4 board-only mounting holes.
 
