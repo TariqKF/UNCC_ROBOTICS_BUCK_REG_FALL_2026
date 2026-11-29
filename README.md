@@ -60,21 +60,21 @@ On the input, the LM74700 drives Q5/Q6 as an "ideal diode". A battery plugged in
 
 <table>
   <tr>
-    <td align="center"><b>Top</b></td>
-    <td align="center"><b>Bottom</b></td>
+    <td align="center"><b>Front</b></td>
+    <td align="center"><b>Back</b></td>
   </tr>
   <tr>
-    <td><img src="images/board-top.png" alt="Top of the board" width="420"></td>
-    <td><img src="images/board-bottom.png" alt="Bottom of the board: team credits, 49er Robotics logo, Docs and GitHub QR codes" width="420"></td>
+    <td><img src="images/board-front.png" alt="Front of the board, looking down its length toward the input XT90" width="420"></td>
+    <td><img src="images/board-back.png" alt="Back of the board: team credits, 49er Robotics logo, Docs and GitHub QR codes" width="420"></td>
   </tr>
 </table>
 
-The bottom side carries the team credits, the 49er Robotics logo, and QR codes to the docs and to this repo.
+The back carries the team credits, the 49er Robotics logo, and QR codes to the docs and to this repo.
 
 **Side profile.** The tallest parts are the XT90s and the electrolytic capacitors.
 
 <p align="center">
-  <img src="images/board-side.png" alt="Side view of the board" width="820">
+  <img src="images/board-side-angle.png" alt="Side view of the board at an angle" width="820">
 </p>
 
 ## PCB Layout
@@ -92,10 +92,10 @@ Four copper layers, each shown on its own. The bottom layer is mirrored so it re
 | **Inner 2 (In2.Cu)** | Second ground plane, plus one short 4S jumper |
 | **Bottom (B.Cu)** | Gate-drive traces from the controller to the MOSFETs, ground pour, team artwork |
 
-All layers stacked, the way they look in the KiCad PCB editor:
+All layers together, as shown in the KiCad PCB editor:
 
 <p align="center">
-  <img src="images/pcb-all-layers.png" alt="All copper layers overlaid" width="900">
+  <img src="images/pcb-editor.png" alt="KiCad PCB editor view with all layers visible" width="900">
 </p>
 
 ## Building It
