@@ -257,7 +257,7 @@
 		(uuid "de552ae9-cde6-4643-8cc7-9de2579dadae")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/lib/3dmodels/AMASS_XT90PW-M.step"
+	(model "${KIPRJMOD}/lib/3d-models/AMASS_XT90PW-M.step"
 		(offset
 			(xyz 5.45 9.4 0)
 		)

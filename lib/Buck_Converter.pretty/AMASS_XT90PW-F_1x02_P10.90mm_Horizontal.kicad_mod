@@ -318,7 +318,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "c568dfa0-9e9b-4091-b521-32066443c7fe")
 	)
-	(model "${KIPRJMOD}/lib/3dmodels/AMASS_XT90PW-F.step"
+	(model "${KIPRJMOD}/lib/3d-models/AMASS_XT90PW-F.step"
 		(offset
 			(xyz 0 0 0)
 		)

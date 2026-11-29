@@ -665,7 +665,7 @@
 			(uuid "1a39e021-c32b-41da-a337-0525a0d814d5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4856,7 +4856,7 @@
 			(uuid "87516996-175b-45b8-addf-94f2486129bf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5382,7 +5382,7 @@
 			(uuid "66e28636-30b6-428b-a99c-6c5a817c5d56")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6540,7 +6540,7 @@
 			(uuid "c7595bab-be53-488b-90e7-e7454657f5d3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8588,7 +8588,7 @@
 			(uuid "dfef3d7d-ceed-4385-ba6f-d1599c3e8353")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10044,7 +10044,7 @@
 			(uuid "4f51ac01-7019-45f8-9544-1bdda7b80695")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/AMASS_XT90PW-M.step"
+		(model "${KIPRJMOD}/lib/3d-models/AMASS_XT90PW-M.step"
 			(offset
 				(xyz 5.45 9.4 0)
 			)
@@ -11540,7 +11540,7 @@
 			(uuid "5f6f5b16-402b-4ed9-9409-ab2f414fe4de")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/AMASS_XT90PW-M.step"
+		(model "${KIPRJMOD}/lib/3d-models/AMASS_XT90PW-M.step"
 			(offset
 				(xyz 5.45 9.4 0)
 			)
@@ -13252,7 +13252,7 @@
 			(uuid "b242a6ef-3f5d-47b4-91ac-4a75d5d48f64")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+		(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 			(offset
 				(xyz 0 0 0)
 			)

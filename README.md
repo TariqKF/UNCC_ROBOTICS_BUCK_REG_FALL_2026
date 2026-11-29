@@ -13,15 +13,32 @@ A high-current synchronous buck converter that steps a 4S battery pack down to a
 - **Snubber** on the switch node to reduce voltage spikes and EMI
 - **Status LEDs:** green and red indicators (D3, D4)
 
-## Repository Contents
+## Folder Layout
 
-| File | Description |
-|---|---|
-| `Buck-Booster-Convertor.kicad_pro` | KiCad project file (open this) |
-| `Buck-Booster-Convertor.kicad_sch` | Top-level schematic |
-| `Buck_Converter.kicad_sch` | Buck converter sub-sheet |
-| `Buck-Booster-Convertor.kicad_pcb` | PCB layout |
-| `Sch_PDF/Buck-Booster-Convertor.pdf` | Schematic PDF (no KiCad needed) |
+```
+Buck-Booster-Convertor/
+├── Buck-Booster-Convertor.kicad_pro   KiCad project — open this
+├── Buck-Booster-Convertor.kicad_sch   Top-level schematic
+├── Buck_Converter.kicad_sch           Buck converter sub-sheet (the actual circuit)
+├── Buck-Booster-Convertor.kicad_pcb   PCB layout
+├── fp-lib-table                       Tells KiCad where the project's footprint libraries are
+├── docs/
+│   └── Buck-Booster-Convertor-schematic.pdf   Schematic PDF (no KiCad needed)
+├── lib/                               Parts made for this board (not in KiCad's stock libraries)
+│   ├── Buck_Converter.pretty/         Footprints: CSD18512Q5B MOSFET, XT90 male/female, ATO fuse holder
+│   ├── Logos.pretty/                  Board artwork: 49er Robotics logo, GitHub QR code
+│   └── 3d-models/                     3D models (.step/.wrl) used by the footprints above
+├── LICENSE                            CC BY 4.0 license text
+└── CITATION.cff                       How to cite this design
+```
+
+The KiCad design files must stay together in the top folder. Everything custom lives under `lib/`, and paths use `${KIPRJMOD}` (the project folder), so the project works wherever it is cloned.
+
+### Modifying the Design
+
+- **Circuit changes:** edit `Buck_Converter.kicad_sch`, then run *Update PCB from Schematic* in the PCB editor.
+- **Adding a custom part:** put its footprint in `lib/Buck_Converter.pretty/` and its 3D model in `lib/3d-models/`, then reference the model as `${KIPRJMOD}/lib/3d-models/<file>`.
+- **Updating the PDF:** in the schematic editor, *File → Plot* to `docs/` (or `kicad-cli sch export pdf`).
 
 ## Opening the Project
 

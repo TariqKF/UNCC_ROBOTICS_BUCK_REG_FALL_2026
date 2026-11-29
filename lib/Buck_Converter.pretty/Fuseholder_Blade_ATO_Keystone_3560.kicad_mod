@@ -81,7 +81,7 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/lib/3dmodels/Keystone_3560_simplified.wrl"
+	(model "${KIPRJMOD}/lib/3d-models/Keystone_3560_simplified.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

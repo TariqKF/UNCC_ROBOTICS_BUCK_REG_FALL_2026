@@ -280,7 +280,7 @@
 		(uuid "a3fe726e-d9d2-4586-b39f-5a6a8b235bbe")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/lib/3dmodels/CSD18512Q5B_VSONP-8_stand-in.step"
+	(model "${KIPRJMOD}/lib/3d-models/CSD18512Q5B_VSONP-8_stand-in.step"
 		(offset
 			(xyz 0 0 0)
 		)
